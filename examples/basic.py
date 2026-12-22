@@ -6,10 +6,11 @@ import sys
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
-from imgomni import ImgOmni
 from PySide6.QtCore import QBuffer, QByteArray, QIODevice
 from PySide6.QtGui import QColor, QImage
 from PySide6.QtWidgets import QApplication, QTextEdit
+
+from imgomni import ImgOmni
 
 
 def make_data_url():
